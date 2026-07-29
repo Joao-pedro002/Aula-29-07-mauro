@@ -1,0 +1,13 @@
+void main() {
+  String nome = "Camiseta ADS";
+  int quantidade = 3;
+  double preco = 49.90;
+  bool disponivel = true;
+  const imposto = 5;
+  double precototal = (quantidade * preco) * (1 + imposto/100);
+  print("Produto: " + nome);
+  print("Disponivel em estoque: ${disponivel}");
+  print("Quantidade: " + quantidade.toString());
+  print("Preço unitário: " + preco.toString());
+  print("Valor total: R\$" + precototal.toString());
+}
